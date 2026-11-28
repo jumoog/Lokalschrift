@@ -1,0 +1,70 @@
+name: Test
+
+# Builds and tests every pull request, such as Dependabot's, and every push to main, so that an update
+# that breaks something shows before it's merged. Like the release, Rust compiles in the project's
+# Docker container on Linux and the tests run on Windows, since they use Windows APIs.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A newer push to the same pull request makes an older run pointless.
+concurrency:
+  group: test-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  compile:
+    runs-on: self-hosted
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Build the container
+        run: docker build -t lokalschrift-rust docker
+
+      # Formatting and clippy come first, as they fail fastest. Clippy's warnings count as errors, so
+      # that none pile up unseen. The notices step also checks every crate's licence against
+      # packaging/about.toml, so an update that brings in a licence nobody looked at fails here.
+      - name: Check, compile the app, its tests, and its notices
+        run: |
+          mkdir -p dist
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -e CARGO_HOME=/tmp/cargo -e CARGO_TARGET_DIR=/tmp/target \
+            -v "$PWD:/work" lokalschrift-rust sh -ec '
+              T=x86_64-pc-windows-gnu
+              cargo fmt --check
+              cargo clippy --locked --all-targets --target $T -- -D warnings
+              cargo build --locked --bins --target $T
+              cargo test --no-run --lib --locked --target $T 2>&1 | tee /tmp/build.log
+              cp "$(sed -n "s/.*Executable .*(\(.*\.exe\)).*/\1/p" /tmp/build.log | head -1)" dist/lokalschrift-tests.exe
+              cargo about generate --locked --config packaging/about.toml --target $T packaging/about.hbs -o dist/THIRD-PARTY-NOTICES.txt
+            '
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: tests
+          path: dist/lokalschrift-tests.exe
+          if-no-files-found: error
+          retention-days: 3
+
+  test:
+    needs: compile
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: tests
+          path: dist
+
+      - name: Run the tests
+        shell: pwsh
+        run: |
+          dist\lokalschrift-tests.exe
+          if ($LASTEXITCODE -ne 0) { throw "tests failed" }

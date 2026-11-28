@@ -1,0 +1,925 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-09T19:05:00Z",
+  "title": "Design System: Lokalschrift",
+  "extensions": {
+    "colorMeta": {
+      "recording-red": {
+        "role": "primary",
+        "displayName": "Aufnahmerot",
+        "canonical": "#e5484d",
+        "tonalRamp": [
+          "#3e0000",
+          "#650000",
+          "#8d0000",
+          "#b60d26",
+          "#de4148",
+          "#ff6969",
+          "#ff8f8c",
+          "#ffb5b0"
+        ]
+      },
+      "busy-amber": {
+        "role": "primary",
+        "displayName": "Bernstein",
+        "canonical": "#f5a524",
+        "tonalRamp": [
+          "#2c0000",
+          "#4f0200",
+          "#712a00",
+          "#954c00",
+          "#ba6e00",
+          "#e09200",
+          "#ffb63e",
+          "#ffdc6a"
+        ]
+      },
+      "ready-green": {
+        "role": "primary",
+        "displayName": "Bereit-Grün",
+        "canonical": "#3e9b6e",
+        "tonalRamp": [
+          "#001600",
+          "#00330e",
+          "#00532b",
+          "#01744a",
+          "#39976a",
+          "#5fbb8c",
+          "#85e0af",
+          "#aaffd4"
+        ]
+      },
+      "link-blue-dark": {
+        "role": "secondary",
+        "displayName": "Link Blue, dark",
+        "canonical": "#5aaaff",
+        "tonalRamp": [
+          "#000046",
+          "#001d68",
+          "#00408c",
+          "#0062b1",
+          "#3385d7",
+          "#59a9fe",
+          "#7dceff",
+          "#a2f4ff"
+        ]
+      },
+      "link-blue-light": {
+        "role": "secondary",
+        "displayName": "Link Blue, light",
+        "canonical": "#009bff",
+        "tonalRamp": [
+          "#000053",
+          "#001776",
+          "#003e9b",
+          "#0062c1",
+          "#0086e8",
+          "#27abff",
+          "#57d0ff",
+          "#80f7ff"
+        ]
+      },
+      "selection-dark": {
+        "role": "secondary",
+        "displayName": "Selection Blue, dark",
+        "canonical": "#005c80",
+        "tonalRamp": [
+          "#000c2b",
+          "#002a4b",
+          "#00496b",
+          "#19698e",
+          "#428bb2",
+          "#66afd7",
+          "#8ad4fd",
+          "#affaff"
+        ]
+      },
+      "selection-light": {
+        "role": "secondary",
+        "displayName": "Selection Blue, light",
+        "canonical": "#90d1ff",
+        "tonalRamp": [
+          "#000a2d",
+          "#00284d",
+          "#00476e",
+          "#266790",
+          "#4a89b4",
+          "#6dadd9",
+          "#91d2ff",
+          "#b5f8ff"
+        ]
+      },
+      "selection-text-dark": {
+        "role": "secondary",
+        "displayName": "Selection Text, dark",
+        "canonical": "#c0deff",
+        "tonalRamp": [
+          "#000c2b",
+          "#002a4b",
+          "#00496b",
+          "#19698e",
+          "#428bb2",
+          "#66afd7",
+          "#8ad4fd",
+          "#c0deff"
+        ]
+      },
+      "selection-text-light": {
+        "role": "secondary",
+        "displayName": "Selection Text, light",
+        "canonical": "#00537d",
+        "tonalRamp": [
+          "#000c2b",
+          "#002a4b",
+          "#00537d",
+          "#19698e",
+          "#428bb2",
+          "#66afd7",
+          "#8ad4fd",
+          "#affaff"
+        ]
+      },
+      "button-pressed-dark": {
+        "role": "neutral",
+        "displayName": "Control Pressed, dark",
+        "canonical": "#4a4a4a",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "button-pressed-light": {
+        "role": "neutral",
+        "displayName": "Control Pressed, light",
+        "canonical": "#d0d0d0",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "strong-dark": {
+        "role": "neutral",
+        "displayName": "Strong, dark",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "strong-light": {
+        "role": "neutral",
+        "displayName": "Strong, light",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "panel-dark": {
+        "role": "neutral",
+        "displayName": "Panel, dark",
+        "canonical": "#1b1b1b",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "panel-light": {
+        "role": "neutral",
+        "displayName": "Panel, light",
+        "canonical": "#f8f8f8",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "field-dark": {
+        "role": "neutral",
+        "displayName": "Field, dark",
+        "canonical": "#0a0a0a",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "field-light": {
+        "role": "neutral",
+        "displayName": "Field, light",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "button-dark": {
+        "role": "neutral",
+        "displayName": "Control, dark",
+        "canonical": "#323232",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "button-light": {
+        "role": "neutral",
+        "displayName": "Control, light",
+        "canonical": "#e6e6e6",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "button-hover-dark": {
+        "role": "neutral",
+        "displayName": "Control Hover, dark",
+        "canonical": "#404040",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "button-hover-light": {
+        "role": "neutral",
+        "displayName": "Control Hover, light",
+        "canonical": "#dcdcdc",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Line, dark",
+        "canonical": "#3c3c3c",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "line-light": {
+        "role": "neutral",
+        "displayName": "Line, light",
+        "canonical": "#bebebe",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "text-dark": {
+        "role": "neutral",
+        "displayName": "Text, dark",
+        "canonical": "#8c8c8c",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "text-light": {
+        "role": "neutral",
+        "displayName": "Text, light",
+        "canonical": "#505050",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "button-text-dark": {
+        "role": "neutral",
+        "displayName": "Control Text, dark",
+        "canonical": "#d7d7d7",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "button-text-light": {
+        "role": "neutral",
+        "displayName": "Control Text, light",
+        "canonical": "#3c3c3c",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "quiet-gray-dark": {
+        "role": "neutral",
+        "displayName": "Quiet Gray, dark",
+        "canonical": "#a0a0a0",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "quiet-gray-light": {
+        "role": "neutral",
+        "displayName": "Quiet Gray, light",
+        "canonical": "#6e6e6e",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "hint-dark": {
+        "role": "neutral",
+        "displayName": "Hint, dark",
+        "canonical": "#7c7c7c",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "hint-light": {
+        "role": "neutral",
+        "displayName": "Hint, light",
+        "canonical": "#707070",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "outline-dark": {
+        "role": "neutral",
+        "displayName": "Outline, dark",
+        "canonical": "#6e6e6e",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "outline-light": {
+        "role": "neutral",
+        "displayName": "Outline, light",
+        "canonical": "#8c8c8c",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "indicator-black": {
+        "role": "neutral",
+        "displayName": "Indicator Black",
+        "canonical": "#18181b",
+        "tonalRamp": [
+          "#0b0b0e",
+          "#252528",
+          "#424245",
+          "#616164",
+          "#828286",
+          "#a4a4a9",
+          "#c9c9cd",
+          "#eeeef2"
+        ]
+      },
+      "speaker-blue-dark": {
+        "role": "tertiary",
+        "displayName": "Speaker Blue, dark",
+        "canonical": "#6cb6ff",
+        "tonalRamp": [
+          "#00003e",
+          "#002260",
+          "#004283",
+          "#1264a7",
+          "#3c86cc",
+          "#60aaf2",
+          "#85cfff",
+          "#a9f5ff"
+        ]
+      },
+      "speaker-green-dark": {
+        "role": "tertiary",
+        "displayName": "Speaker Green, dark",
+        "canonical": "#8ddb8c",
+        "tonalRamp": [
+          "#001500",
+          "#003300",
+          "#005200",
+          "#257429",
+          "#4a964b",
+          "#6eba6d",
+          "#92e091",
+          "#b7ffb5"
+        ]
+      },
+      "speaker-orange-dark": {
+        "role": "tertiary",
+        "displayName": "Speaker Orange, dark",
+        "canonical": "#f69d50",
+        "tonalRamp": [
+          "#2e0000",
+          "#510000",
+          "#742500",
+          "#994700",
+          "#be6a0b",
+          "#e58d3f",
+          "#ffb165",
+          "#ffd78b"
+        ]
+      },
+      "speaker-lilac-dark": {
+        "role": "tertiary",
+        "displayName": "Speaker Lilac, dark",
+        "canonical": "#dcbdfb",
+        "tonalRamp": [
+          "#160028",
+          "#311546",
+          "#4f3367",
+          "#6f5389",
+          "#9174ad",
+          "#b496d2",
+          "#d9baf8",
+          "#ffdfff"
+        ]
+      },
+      "speaker-coral-dark": {
+        "role": "tertiary",
+        "displayName": "Speaker Coral, dark",
+        "canonical": "#f47067",
+        "tonalRamp": [
+          "#370000",
+          "#5d0000",
+          "#840005",
+          "#ab2c2a",
+          "#d3524b",
+          "#fb766d",
+          "#ff9b90",
+          "#ffc1b4"
+        ]
+      },
+      "speaker-teal-dark": {
+        "role": "tertiary",
+        "displayName": "Speaker Teal, dark",
+        "canonical": "#39c5cf",
+        "tonalRamp": [
+          "#00141f",
+          "#00323d",
+          "#00525c",
+          "#00737d",
+          "#0096a0",
+          "#27bac4",
+          "#5adfe9",
+          "#84ffff"
+        ]
+      },
+      "speaker-yellow-dark": {
+        "role": "tertiary",
+        "displayName": "Speaker Yellow, dark",
+        "canonical": "#e0c95c",
+        "tonalRamp": [
+          "#1b0400",
+          "#372100",
+          "#563f00",
+          "#766000",
+          "#988200",
+          "#bca533",
+          "#e1c95d",
+          "#ffef83"
+        ]
+      },
+      "speaker-pink-dark": {
+        "role": "tertiary",
+        "displayName": "Speaker Pink, dark",
+        "canonical": "#ff9bce",
+        "tonalRamp": [
+          "#2a0014",
+          "#4d002f",
+          "#71184d",
+          "#953c6e",
+          "#bb5e8f",
+          "#e280b3",
+          "#ffa4d7",
+          "#ffc9fd"
+        ]
+      },
+      "speaker-blue-light": {
+        "role": "tertiary",
+        "displayName": "Speaker Blue, light",
+        "canonical": "#006eda",
+        "tonalRamp": [
+          "#050057",
+          "#000c7b",
+          "#0038a0",
+          "#005cc7",
+          "#2280ee",
+          "#4ba5ff",
+          "#71cbff",
+          "#96f1ff"
+        ]
+      },
+      "speaker-green-light": {
+        "role": "tertiary",
+        "displayName": "Speaker Green, light",
+        "canonical": "#228221",
+        "tonalRamp": [
+          "#001600",
+          "#003400",
+          "#005400",
+          "#0f7611",
+          "#3d993a",
+          "#62be5e",
+          "#87e382",
+          "#acffa6"
+        ]
+      },
+      "speaker-orange-light": {
+        "role": "tertiary",
+        "displayName": "Speaker Orange, light",
+        "canonical": "#b15709",
+        "tonalRamp": [
+          "#2f0000",
+          "#530000",
+          "#772000",
+          "#9c4400",
+          "#c26623",
+          "#e9894b",
+          "#ffae6f",
+          "#ffd394"
+        ]
+      },
+      "speaker-lilac-light": {
+        "role": "tertiary",
+        "displayName": "Speaker Lilac, light",
+        "canonical": "#973bf3",
+        "tonalRamp": [
+          "#280062",
+          "#420088",
+          "#5f00ae",
+          "#7f0ed6",
+          "#a047fe",
+          "#c370ff",
+          "#e897ff",
+          "#ffbeff"
+        ]
+      },
+      "speaker-coral-light": {
+        "role": "tertiary",
+        "displayName": "Speaker Coral, light",
+        "canonical": "#dd1d10",
+        "tonalRamp": [
+          "#440000",
+          "#6d0000",
+          "#960000",
+          "#c00000",
+          "#ea2f20",
+          "#ff5c48",
+          "#ff846d",
+          "#ffac92"
+        ]
+      },
+      "speaker-teal-light": {
+        "role": "tertiary",
+        "displayName": "Speaker Teal, light",
+        "canonical": "#207c82",
+        "tonalRamp": [
+          "#001319",
+          "#002f36",
+          "#004e54",
+          "#066f75",
+          "#3a9197",
+          "#60b5bb",
+          "#85dae0",
+          "#abffff"
+        ]
+      },
+      "speaker-yellow-light": {
+        "role": "tertiary",
+        "displayName": "Speaker Yellow, light",
+        "canonical": "#837019",
+        "tonalRamp": [
+          "#180600",
+          "#342200",
+          "#534000",
+          "#736000",
+          "#95822f",
+          "#b8a555",
+          "#ddc979",
+          "#ffef9d"
+        ]
+      },
+      "speaker-pink-light": {
+        "role": "tertiary",
+        "displayName": "Speaker Pink, light",
+        "canonical": "#db0070",
+        "tonalRamp": [
+          "#410005",
+          "#6a001e",
+          "#93003a",
+          "#bd0058",
+          "#e61d79",
+          "#ff519b",
+          "#ff7abf",
+          "#ffa1e4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "section-heading": {
+        "displayName": "Section heading",
+        "purpose": "A heading inside a summary, and the two headings on the Sicherung page. The largest text in the window."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Transcripts, summaries, tasks, settings and hints."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, tabs, fields and checkboxes."
+      },
+      "indicator": {
+        "displayName": "Indicator",
+        "purpose": "Text on the floating indicators, drawn by Windows."
+      }
+    },
+    "shadows": [
+      {
+        "name": "dialog",
+        "value": "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1)",
+        "purpose": "Dialogs, such as confirmations before sending or deleting. gpui's shadow_lg."
+      },
+      {
+        "name": "menu",
+        "value": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1)",
+        "purpose": "Drop-down lists and the right-click menu. gpui's shadow_md."
+      }
+    ],
+    "motion": [],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "The only button rank: compact, with what it does said in its label. Dimmed while it can't run yet, such as adding an empty task.",
+      "html": "<button class=\"ds-btn\">Zusammenfassen</button> <button class=\"ds-btn\" disabled>Hinzufügen</button>",
+      "css": ".ds-btn { font: 300 13px Ubuntu, 'Segoe UI', sans-serif; height: 20px; padding: 0 8px; border: 1px solid #6e6e6e; border-radius: 6px; background: #323232; color: #d7d7d7; white-space: nowrap; cursor: pointer; } .ds-btn:hover:not(:disabled) { background: #404040; color: #ffffff; } .ds-btn:active:not(:disabled) { background: #4a4a4a; } .ds-btn:focus-visible { outline: 1px solid #005c80; } .ds-btn:disabled { opacity: 0.5; cursor: default; }"
+    },
+    {
+      "name": "Tabs",
+      "kind": "nav",
+      "refersTo": "tab-selected-dark",
+      "description": "The five pages along the top of the window. Only the chosen one has a fill; the same treatment marks chosen entries in lists.",
+      "html": "<nav class=\"ds-tabs\"><a class=\"ds-tab\">Verlauf</a><a class=\"ds-tab\">Meetings</a><a class=\"ds-tab ds-tab-on\">Aufgaben</a><a class=\"ds-tab\">Wörterbuch</a><a class=\"ds-tab\">Einstellungen</a></nav>",
+      "css": ".ds-tabs { display: flex; gap: 4px; background: #1b1b1b; padding: 8px; } .ds-tab { font: 300 13px Ubuntu, 'Segoe UI', sans-serif; padding: 1px 4px; border-radius: 6px; color: #8c8c8c; cursor: pointer; } .ds-tab:hover { background: #404040; color: #ffffff; } .ds-tab-on, .ds-tab-on:hover { background: #005c80; color: #c0deff; } .ds-tab:focus-visible { outline: 1px solid #005c80; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-dark",
+      "description": "One line, with a hint inside saying what it's for, as there are no separate field labels.",
+      "html": "<input class=\"ds-input\" placeholder=\"Aufgaben durchsuchen\">",
+      "css": ".ds-input { font: 300 13px Ubuntu, 'Segoe UI', sans-serif; height: 20px; width: 240px; padding: 0 4px; border: 1px solid #6e6e6e; border-radius: 6px; background: #0a0a0a; color: #d7d7d7; } .ds-input::placeholder { color: #7c7c7c; } .ds-input:focus-visible { outline: none; border-color: #005c80; box-shadow: 0 0 0 1px #005c80; }"
+    },
+    {
+      "name": "Drop-down",
+      "kind": "custom",
+      "description": "A button saying what's chosen, with a chevron, that opens the choices below it in a menu.",
+      "html": "<div class=\"ds-select\"><button class=\"ds-select-btn\">Taste beim Sprechen halten<svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m6 9 6 6 6-6\"/></svg></button><div class=\"ds-menu\"><a class=\"ds-option ds-option-on\">Taste beim Sprechen halten</a><a class=\"ds-option\">Einmal drücken zum Starten, nochmal zum Beenden</a></div></div>",
+      "css": ".ds-select { display: inline-flex; flex-direction: column; gap: 2px; font: 300 13px Ubuntu, 'Segoe UI', sans-serif; } .ds-select-btn { font: inherit; display: inline-flex; align-items: center; gap: 4px; height: 20px; padding: 0 4px 0 8px; border: 1px solid #6e6e6e; border-radius: 6px; background: #323232; color: #d7d7d7; white-space: nowrap; cursor: pointer; } .ds-select-btn svg { color: #8c8c8c; } .ds-select-btn:hover { background: #404040; color: #ffffff; } .ds-select-btn:focus-visible { outline: 1px solid #005c80; } .ds-menu { display: flex; flex-direction: column; gap: 2px; padding: 4px; background: #1b1b1b; border: 1px solid #3c3c3c; border-radius: 6px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1); } .ds-option { padding: 1px 4px; border-radius: 6px; color: #8c8c8c; white-space: nowrap; cursor: pointer; } .ds-option:hover { background: #404040; color: #ffffff; } .ds-option-on, .ds-option-on:hover { background: #005c80; color: #c0deff; }"
+    },
+    {
+      "name": "Checkbox",
+      "kind": "custom",
+      "description": "A small outlined box with a tick, and its label; clicking either toggles it.",
+      "html": "<label class=\"ds-check\"><span class=\"ds-box\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg></span>Stimmen in späteren Meetings wiedererkennen</label>",
+      "css": ".ds-check { display: inline-flex; align-items: center; gap: 6px; font: 300 13px Ubuntu, 'Segoe UI', sans-serif; color: #8c8c8c; cursor: pointer; } .ds-check:hover { color: #ffffff; } .ds-box { display: inline-flex; align-items: center; justify-content: center; width: 14px; height: 14px; box-sizing: border-box; border: 1px solid #6e6e6e; border-radius: 3px; background: #0a0a0a; color: #ffffff; } .ds-check:focus-within .ds-box { outline: 1px solid #005c80; }"
+    },
+    {
+      "name": "Task Row",
+      "kind": "custom",
+      "description": "A task under its meeting's title link: the person brighter, the task in the reading color, the deadline quiet, and two small buttons. Done tasks are struck through.",
+      "html": "<div class=\"ds-task-head\">Runde zum Angebot</div><div class=\"ds-task\"><span class=\"ds-tbox\"></span><span class=\"ds-who\">Mira</span><span class=\"ds-what\">Zahlen prüfen</span><span class=\"ds-due\">bis Freitag</span><button class=\"ds-small\">Bearbeiten</button><button class=\"ds-small\">Löschen</button></div><div class=\"ds-task ds-done\"><span class=\"ds-tbox\"></span><span class=\"ds-who\">Tobias</span><span class=\"ds-what\">Raum buchen</span><button class=\"ds-small\">Bearbeiten</button><button class=\"ds-small\">Löschen</button></div>",
+      "css": ".ds-task-head { font: 300 13px Ubuntu, 'Segoe UI', sans-serif; color: #5aaaff; cursor: pointer; padding: 0 8px; background: #1b1b1b; } .ds-task-head:hover { text-decoration: underline; } .ds-task { font: 300 13px Ubuntu, 'Segoe UI', sans-serif; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 3px 8px; background: #1b1b1b; } .ds-tbox { width: 14px; height: 14px; box-sizing: border-box; border: 1px solid #6e6e6e; border-radius: 3px; background: #0a0a0a; } .ds-who { color: #ffffff; } .ds-what { color: #d7d7d7; } .ds-due { color: #a0a0a0; } .ds-done .ds-who, .ds-done .ds-what, .ds-done .ds-due { text-decoration: line-through; } .ds-small { font: inherit; height: 20px; padding: 0 4px; border: 1px solid #6e6e6e; border-radius: 6px; background: #323232; color: #d7d7d7; cursor: pointer; } .ds-small:hover { background: #404040; color: #ffffff; } .ds-small:active { background: #4a4a4a; } .ds-small:focus-visible { outline: 1px solid #005c80; }"
+    },
+    {
+      "name": "Transcript Part",
+      "kind": "custom",
+      "description": "A speaker's name in their color and the time in Quiet Gray, then the text below in the reading color. Unassigned speech is labelled in Quiet Gray.",
+      "html": "<div class=\"ds-part\"><div class=\"ds-head\"><span class=\"ds-name\">Sprecher 1</span><span class=\"ds-time\">00:02</span></div><p class=\"ds-said\">Das Angebot geht diese Woche raus, wenn die Zahlen stimmen.</p></div><div class=\"ds-part\"><div class=\"ds-head\"><span class=\"ds-time\">Nicht zugeordnet</span><span class=\"ds-time\">00:13</span></div><p class=\"ds-said\">Ja.</p></div>",
+      "css": ".ds-part { font: 300 13px Ubuntu, 'Segoe UI', sans-serif; padding: 0 8px 12px; background: #1b1b1b; } .ds-head { display: flex; gap: 8px; } .ds-name { color: #6cb6ff; } .ds-time { color: #a0a0a0; } .ds-said { margin: 2px 0 0; color: #d7d7d7; cursor: pointer; }"
+    },
+    {
+      "name": "Confirm Dialog",
+      "kind": "custom",
+      "description": "Before anything that sends data, downloads gigabytes, deletes, or stores voice prints. The page behind takes no clicks until it's answered.",
+      "html": "<div class=\"ds-dialog\"><div class=\"ds-title\">Diese Aufgabe löschen?</div><div class=\"ds-rule\"></div><p class=\"ds-text\">„Zahlen prüfen“ löschen? Sie bleibt weg, auch wenn das Meeting erneut zusammengefasst wird.</p><div class=\"ds-answers\"><button class=\"ds-answer\">Ja</button><button class=\"ds-answer\">Nein</button></div></div>",
+      "css": ".ds-dialog { font: 300 13px Ubuntu, 'Segoe UI', sans-serif; display: flex; flex-direction: column; gap: 6px; width: 460px; max-width: 100%; box-sizing: border-box; padding: 8px; border: 1px solid #3c3c3c; border-radius: 6px; background: #1b1b1b; color: #8c8c8c; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1); } .ds-title { color: #ffffff; } .ds-rule { height: 1px; background: #3c3c3c; } .ds-text { margin: 0; } .ds-answers { display: flex; gap: 8px; } .ds-answer { font: inherit; height: 20px; padding: 0 8px; border: 1px solid #6e6e6e; border-radius: 6px; background: #323232; color: #d7d7d7; cursor: pointer; } .ds-answer:hover { background: #404040; color: #ffffff; } .ds-answer:active { background: #4a4a4a; } .ds-answer:focus-visible { outline: 1px solid #005c80; }"
+    },
+    {
+      "name": "Recording Indicator",
+      "kind": "custom",
+      "refersTo": "recording-indicator",
+      "description": "Floats above other apps during dictation, and lets clicks pass through.",
+      "html": "<div class=\"ds-pill\"><i class=\"ds-dot\"></i><i class=\"ds-bar\" style=\"height:10px\"></i><i class=\"ds-bar\" style=\"height:20px\"></i><i class=\"ds-bar\" style=\"height:14px\"></i><i class=\"ds-bar\" style=\"height:24px\"></i><i class=\"ds-bar\" style=\"height:8px\"></i></div>",
+      "css": ".ds-pill { display: flex; align-items: center; gap: 4px; width: 220px; height: 44px; padding-left: 16px; box-sizing: border-box; border-radius: 22px; background: #18181b; opacity: 0.92; } .ds-dot { width: 10px; height: 10px; margin-right: 10px; border-radius: 50%; background: #e5484d; } .ds-bar { width: 5px; border-radius: 3px; background: #fff; }"
+    },
+    {
+      "name": "Meeting Badge",
+      "kind": "custom",
+      "refersTo": "meeting-badge",
+      "description": "Stays at the top of the screen for as long as a meeting records.",
+      "html": "<div class=\"ds-badge\"><i class=\"ds-badge-dot\"></i>Meeting-Aufnahme  12:04</div>",
+      "css": ".ds-badge { display: flex; align-items: center; width: 210px; height: 30px; padding-left: 12px; box-sizing: border-box; border-radius: 15px; background: #18181b; opacity: 0.92; color: #fff; font: 400 14px 'Segoe UI', sans-serif; white-space: pre; } .ds-badge-dot { width: 10px; height: 10px; margin-right: 8px; border-radius: 50%; background: #e5484d; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Das stille Werkzeug",
+    "overview": "Lokalschrift is a quiet tool. It sits in the tray and does its work from a key while attention stays on another app, and when its window does open, the transcripts, summaries and tasks carry the page. The interface steps back, and a few status signals say what matters: recording, busy, ready.\n\nThe window is drawn with gpui, and its look is Lokalschrift's own: the tokens live in `src/ui/look.rs`, and every control on a page is drawn there or in `src/ui/fields.rs`, rather than taken from a component library. The values started as the defaults of egui, the toolkit the window was first built with, and are kept on purpose, so the window looked the same after the switch. It follows the Windows light or dark setting. Lokalschrift's own marks are the three status colors, the speaker colors in both themes, the outlines on controls, the spacing, the tray icon and the two small floating indicators.\n\nIt's compact in the small and airy in the large: controls stay small and quick, while pages have a wide margin and groups stand well apart.",
+    "keyCharacteristics": [
+      "Follows the Windows light or dark setting, with colors chosen to read in both",
+      "Small, equal controls, with no primary button",
+      "Flat pages, with shadows only on dialogs and menus",
+      "Color only for status and for telling speakers apart",
+      "One light font, with emphasis by brightness",
+      "All text in German, addressing the user as du"
+    ],
+    "rules": [
+      {
+        "name": "The Status Only Rule",
+        "body": "Red, amber and green only ever say recording, busy and ready. Don't use them for decoration, or for errors in the window.",
+        "section": "colors"
+      },
+      {
+        "name": "The Name Not Text Rule",
+        "body": "A speaker's color is on the name. The transcript's text stays in the reading color, so it stays readable however many speakers there are.",
+        "section": "colors"
+      },
+      {
+        "name": "The Both Themes Rule",
+        "body": "Every text color reaches 4.5:1 on its background in both light and dark mode, and a control's outline reaches 3:1. A test checks this.",
+        "section": "colors"
+      },
+      {
+        "name": "The Strong Is Bright Rule",
+        "body": "Emphasis means a brighter text color, as there's only one font weight. A speaker's name, a task's person, and a summary's bold text all work this way, so don't expect bold to stand out on its own.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Page Rule",
+        "body": "A page has no raised surfaces, so no cards. A raised surface always means \"deal with this first\". An outline on a control only marks its edge, and doesn't raise it.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep controls compact (20px high, 6px corners) and give the room to the space between groups and sections, using space before lines.",
+      "Do say what a button does in its German label, addressing the user as du, as buttons don't carry rank by color.",
+      "Do check new colors in both light and dark mode, as Lokalschrift follows the Windows setting.",
+      "Do use the reading color for what a page is there to be read, and normal text only for what explains it.",
+      "Do ask in a dialog before anything that sends data or can't be undone, and say so plainly.",
+      "Do check long German labels against the window's opening width of 900.",
+      "Do keep a setting to one short line of explanation, with the rest in a hover hint.",
+      "Do build a new control from `look.rs` and `fields.rs`, so it registers its label for the tests and keeps the window's look."
+    ],
+    "donts": [
+      "Don't use the status colors for anything but recording, busy and ready.",
+      "Don't add a primary button color, or cards and shadows on a page.",
+      "Don't color transcript text by speaker, only the name.",
+      "Don't use a dark mode color on the light panel or the other way around: the dark speaker colors reach only 1.6:1 to 2.7:1 there.",
+      "Don't use characters that Ubuntu Light lacks, such as arrows, as Windows draws them in another font that doesn't match. The pictures from `draw_the_pages` show it.",
+      "Don't use a gpui-component control whose own words would show, such as its menus, as they're in English."
+    ]
+  }
+}

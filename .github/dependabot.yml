@@ -1,0 +1,37 @@
+# Weekly update pull requests for the Rust crates, the actions in the workflows and the build
+# container's base image. The native libraries in packaging/runtime.ps1 are pinned by hand and aren't
+# covered: Dependabot can't read that script.
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    # windows-future has to be the version the windows crate itself uses, or IAsyncOperation is a
+    # different type and nothing compiles. It moves with windows, by hand, not on its own.
+    ignore:
+      - dependency-name: windows-future
+        update-types:
+          - version-update:semver-major
+          - version-update:semver-minor
+    groups:
+      # Small updates together, so that they come as one pull request a week.
+      crates:
+        update-types:
+          - minor
+          - patch
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns:
+          - "*"
+
+  - package-ecosystem: docker
+    directory: /docker
+    schedule:
+      interval: weekly

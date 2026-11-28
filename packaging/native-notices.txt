@@ -1,0 +1,55 @@
+
+================================================================================
+NATIVE LIBRARIES SHIPPED IN THE runtime FOLDER OR COMPILED INTO lokalschrift.exe
+================================================================================
+
+SQLCipher, Copyright Zetetic LLC. BSD-style licence, compiled into lokalschrift.exe.
+https://github.com/sqlcipher/sqlcipher
+
+OpenSSL, Copyright The OpenSSL Project Authors. Apache License 2.0, compiled into
+lokalschrift.exe. https://github.com/openssl/openssl
+
+OpenVINO and OpenVINO GenAI 2026.4.1, Copyright Intel Corporation.
+Apache License 2.0. https://github.com/openvinotoolkit/openvino
+
+oneTBB, Copyright Intel Corporation. Apache License 2.0.
+https://github.com/uxlfoundation/oneTBB
+
+sherpa-onnx 2.0.1, Copyright Xiaomi Corporation. Apache License 2.0.
+https://github.com/k2-fsa/sherpa-onnx
+
+ONNX Runtime, Copyright Microsoft Corporation. MIT License.
+https://github.com/microsoft/onnxruntime
+
+These libraries' full licence terms and their own third-party notices are in
+the release packages at the addresses above.
+
+The Ubuntu Light font, Copyright 2010-2011 Canonical Ltd., Ubuntu Font Licence
+1.0, compiled into lokalschrift.exe from assets/fonts. The licence's full text is
+in assets/fonts/UFL.txt. https://design.ubuntu.com/font
+
+The icons in assets/icons come from Lucide, ISC License, compiled into
+lokalschrift.exe. The licence's full text is in assets/icons/LICENSE-LUCIDE.txt.
+https://lucide.dev
+
+The shaders in vendor/gpui-pre-windows/shaders_bytes.rs are compiled from gpui's
+own HLSL sources, Apache License 2.0, https://github.com/zed-industries/zed
+
+================================================================================
+MODELS DOWNLOADED AT RUNTIME (NOT PART OF THIS PROGRAM)
+================================================================================
+
+primeline-parakeet, CC BY 4.0, https://huggingface.co/primeline/parakeet-primeline
+Converted to ONNX by OpenVoiceOS, https://huggingface.co/OpenVoiceOS/primeline-parakeet-onnx
+
+Qwen3-8B (OpenVINO conversion), Apache License 2.0,
+https://huggingface.co/OpenVINO/Qwen3-8B-int4-cw-ov
+
+pyannote segmentation 3.0 (sherpa-onnx conversion), MIT License,
+https://huggingface.co/csukuangfj/sherpa-onnx-pyannote-segmentation-3-0
+
+3D-Speaker ERes2Net (sherpa-onnx conversion), Apache License 2.0,
+https://huggingface.co/csukuangfj/speaker-embedding-models
+
+The mel filter bank in assets/nemo128_fbank.bin comes from onnx-asr, MIT License,
+https://github.com/istupakov/onnx-asr

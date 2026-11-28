@@ -1,0 +1,13 @@
+THIRD-PARTY NOTICES FOR LOKALSCHRIFT
+
+Lokalschrift contains the open-source components below.
+
+{{#each licenses}}
+--------------------------------------------------------------------------------
+{{name}} ({{id}})
+Used by:{{#each used_by}} {{crate.name}} {{crate.version}}{{#unless @last}},{{/unless}}{{/each}}
+--------------------------------------------------------------------------------
+
+{{text}}
+
+{{/each}}

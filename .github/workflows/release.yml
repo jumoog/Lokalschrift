@@ -1,0 +1,141 @@
+name: Build and release
+
+# Pushing a version tag such as v0.3.0 builds the installer and publishes a GitHub release.
+# Running the workflow by hand from the Actions tab only builds it, as a downloadable artifact.
+#
+# Rust compiles in the project's Docker container on Linux. Testing and the installer happen on
+# Windows, since the tests use Windows APIs and the installer tool is a Windows program.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compile:
+    runs-on: self-hosted
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # to confirm a release tag is on main
+          persist-credentials: false
+
+      - name: Check the tag is on main and matches the project version
+        if: startsWith(github.ref, 'refs/tags/')
+        run: |
+          git merge-base --is-ancestor "$GITHUB_SHA" origin/main || { echo "Tag $GITHUB_REF_NAME isn't on main"; exit 1; }
+          version=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
+          [ "v$version" = "$GITHUB_REF_NAME" ] || { echo "Tag $GITHUB_REF_NAME doesn't match version $version"; exit 1; }
+
+      - name: Build the container
+        run: docker build -t lokalschrift-rust docker
+
+      - name: Compile the app, its tests, and its notices
+        run: |
+          mkdir -p dist
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -e CARGO_HOME=/tmp/cargo -e CARGO_TARGET_DIR=/tmp/target \
+            -v "$PWD:/work" lokalschrift-rust sh -ec '
+              T=x86_64-pc-windows-gnu
+              cargo build --release --locked --bin lokalschrift --target $T
+              cp /tmp/target/$T/release/lokalschrift.exe dist/
+              cargo test --no-run --lib --locked --target $T 2>&1 | tee /tmp/build.log
+              cp "$(sed -n "s/.*Executable .*(\(.*\.exe\)).*/\1/p" /tmp/build.log | head -1)" dist/lokalschrift-tests.exe
+              cargo about generate --locked --config packaging/about.toml --target $T packaging/about.hbs -o dist/THIRD-PARTY-NOTICES.txt
+            '
+          cat packaging/native-notices.txt >> dist/THIRD-PARTY-NOTICES.txt
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: compiled
+          path: dist/
+          if-no-files-found: error
+
+  package:
+    needs: compile
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: compiled
+          path: dist
+
+      - name: Run the tests
+        shell: pwsh
+        run: |
+          dist\lokalschrift-tests.exe
+          if ($LASTEXITCODE -ne 0) { throw "tests failed" }
+          Remove-Item dist\lokalschrift-tests.exe
+
+      - name: Install Inno Setup
+        shell: pwsh
+        run: choco install innosetup --version=6.7.1 -y --no-progress
+
+      - name: Build the installer
+        shell: pwsh
+        run: packaging\build.ps1 -SkipCompile
+
+      - name: Check the app starts
+        shell: pwsh
+        run: packaging\check_exe.ps1 dist\lokalschrift.exe
+
+      - name: Add a checksum
+        shell: pwsh
+        run: |
+          $setup = Get-Item dist\lokalschrift-setup-*.exe
+          $hash = (Get-FileHash $setup -Algorithm SHA256).Hash.ToLower()
+          "$hash  $($setup.Name)" | Out-File "$($setup.FullName).sha256" -Encoding ascii
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lokalschrift-setup
+          path: |
+            dist/lokalschrift-setup-*.exe
+            dist/lokalschrift-setup-*.exe.sha256
+          if-no-files-found: error
+
+      - name: Save the self-test report
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: self-test-report
+          path: dist/self-test.json
+          if-no-files-found: ignore
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: package
+    runs-on: self-hosted
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: lokalschrift-setup
+
+      # Lets anyone verify a public release came from this workflow. GitHub only offers this for
+      # public repositories on most plans, so private ones skip it.
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        if: ${{ !github.event.repository.private }}
+        with:
+          subject-path: lokalschrift-setup-*.exe
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG" lokalschrift-setup-*.exe lokalschrift-setup-*.exe.sha256 \
+            --title "Lokalschrift $TAG" \
+            --generate-notes
